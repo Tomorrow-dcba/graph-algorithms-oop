@@ -13,7 +13,7 @@
 ## 目录结构
 
 ```text
-graph_algorithms/
+graph-algorithms-oop/
 ├── graphalgo/
 │   ├── core/             graph.py, bipartite.py, union_find.py, algorithm.py
 │   ├── traversal/        dfs.py, bfs.py, dfscv.py, dfsbpt.py, dfsblk.py
